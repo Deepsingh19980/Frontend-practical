@@ -1,0 +1,68 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  background: #ffffff;
+  padding: 15px 40px;
+  text-align: center;
+}
+
+.phone {
+  font-size: 20px;
+  color: #777;
+  margin-bottom: 15px;
+}
+
+.menu {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  font-size: 20px;
+  color: #c4c4c4;
+}
+
+.logo {
+  font-size: 35px;
+  color: #2c98d6;
+  font-weight: bold;
+}
+
+/* Hero Section */
+.hero {
+  height: 80vh;
+  background: url('https://images.pexels.com/photos/9130342/pexels-photo-9130342.jpeg') no-repeat center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Overlay box */
+.overlay {
+  background: white;
+  padding: 56px 70px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  box-shadow: 0 40px 20px rgba(0,0,0,0.15);
+}
+
+.overlay p {
+  color: #00acfc;
+  font-size: 45px;
+}
+
+/* Button */
+.overlay button {
+  padding: 45px 56px;
+  background: #2ab4a2;
+  color: white;
+  border: none;
+  cursor: default;
+  font-size: 19px;
+}
